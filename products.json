@@ -1,0 +1,196 @@
+{
+  "products": [
+    {
+      "slug": "copper-bottle",
+      "number": "01",
+      "name": "Hammered Copper Water Bottle",
+      "category": "Everyday wellness ritual",
+      "image": "assets/bottle-hero.png",
+      "short": "A beautifully textured copper bottle with a fitted copper lid and cream macramé carry bag.",
+      "description": "A traditional-feeling copper vessel with a distinctive hammered surface, fitted copper lid and cream macramé carry bag. Designed for a simple everyday water routine.",
+      "tradition": "Copper vessels have a long history in Indian homes and kitchens. In traditional Ayurvedic practice, water stored in copper vessels has been valued as part of certain daily routines. This is cultural context, not a medical claim or treatment recommendation.",
+      "uses": [
+        "For storing plain drinking water as part of an everyday routine.",
+        "A practical reusable vessel for home or travel.",
+        "A thoughtful gift inspired by traditional Indian household objects."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Copper"
+        ],
+        [
+          "Finish",
+          "Hammered texture"
+        ],
+        [
+          "Lid",
+          "Fitted copper lid"
+        ],
+        [
+          "Carry bag",
+          "Cream macramé"
+        ]
+      ],
+      "howto": [
+        "Before first use, wash the bottle and lid with mild dish soap and lukewarm water.",
+        "Fill with clean drinking water and close the lid securely.",
+        "If following a traditional copper-water routine, some people fill the bottle in the evening and drink the water the following morning. Follow your own health professional’s advice if you have dietary or medical concerns.",
+        "Rinse and dry the bottle regularly. Do not leave water stored indefinitely."
+      ],
+      "care": [
+        "Hand wash only with mild soap and a soft sponge or cloth.",
+        "Rinse thoroughly and dry completely after washing.",
+        "Do not put the bottle in a dishwasher.",
+        "Avoid storing acidic drinks, carbonated drinks, juice, milk or other beverages unless the product instructions specifically permit them.",
+        "Do not use steel wool, harsh scouring pads or abrasive cleaners on the hammered surface.",
+        "Natural copper develops a patina over time. This is normal."
+      ],
+      "clean_steps": [
+        [
+          "01",
+          "Empty & rinse",
+          "Pour out remaining water. Rinse the inside with clean, lukewarm water.",
+          "💧"
+        ],
+        [
+          "02",
+          "Wash gently",
+          "Use mild dish soap and a soft sponge or cloth. Clean the lid too.",
+          "🫧"
+        ],
+        [
+          "03",
+          "Rinse well",
+          "Rinse away all soap. Avoid leaving residue inside the bottle.",
+          "🚿"
+        ],
+        [
+          "04",
+          "Dry completely",
+          "Wipe with a clean soft cloth and leave open until fully dry.",
+          "☀️"
+        ]
+      ],
+      "warning": "For occasional brightening, use a copper-safe cleaner according to its label. A traditional lemon-and-salt method can alter the finish, so use sparingly, rinse very thoroughly and dry immediately. Avoid storing acidic drinks.",
+      "gallery": [
+        [
+          "assets/bottle-hammered-original.webp",
+          "Hammered copper finish"
+        ],
+        [
+          "assets/bottle-lifestyle-original.webp",
+          "Bottle and macramé carry bag"
+        ],
+        [
+          "assets/bottle-closeup.png",
+          "Copper bottle details"
+        ],
+        [
+          "assets/bottle-carry.png",
+          "Handwoven carry bag"
+        ]
+      ],
+      "manual": true,
+      "page": "copper-bottle.html",
+      "image_mode": "contain"
+    },
+    {
+      "slug": "incense-burner",
+      "number": "02",
+      "name": "2-in-1 Brass Incense & Aroma Oil Burner",
+      "category": "Indian-inspired ritual",
+      "image": "assets/incense-hero.png",
+      "short": "An ornate gold-toned tabletop burner with a perforated upper tray, lower candle holder and wooden side handle.",
+      "description": "A decorative tabletop incense burner designed to bring a considered ritual detail to a prayer, meditation or home fragrance space. The design features a perforated upper tray, lower candle holder and wooden side handle.",
+      "tradition": "Incense has a long-standing place in many Indian household, devotional and welcoming rituals. Its fragrance is often used to mark a moment of prayer, meditation or quiet reflection. Practices vary across regions, families and traditions.",
+      "uses": [
+        "For suitable incense material, following the incense manufacturer’s directions.",
+        "As a decorative accent for a prayer, meditation or calm home space.",
+        "For a small candle in the lower holder, if the candle fits securely."
+      ],
+      "specs": [
+        [
+          "Approx. width",
+          "3 inches"
+        ],
+        [
+          "Approx. height",
+          "4 inches"
+        ],
+        [
+          "Upper tray",
+          "Perforated"
+        ],
+        [
+          "Handle",
+          "Wooden"
+        ]
+      ],
+      "howto": [
+        "Place the burner on a stable, heat-resistant, non-flammable surface away from curtains and other combustible materials.",
+        "Place only suitable incense material on the perforated upper tray. Do not overload it.",
+        "Light the incense according to its manufacturer’s instructions. Extinguish the flame if it is intended to smoulder.",
+        "If using the lower candle holder, use a small candle that fits securely and remains centred.",
+        "Never leave burning incense or a candle unattended. Keep children, pets and flammable objects away.",
+        "Allow all ash and metal to cool completely before touching, emptying or cleaning the burner."
+      ],
+      "care": [
+        "Wait until the burner and all ash are completely cool.",
+        "Empty ash and residue gently.",
+        "Wipe with a soft, dry cloth. If needed, use a slightly damp soft cloth, then dry thoroughly.",
+        "Do not immerse the wooden handle in water.",
+        "Avoid abrasive powders, steel wool, bleach and harsh chemical cleaners.",
+        "Keep the burner dry when stored. Metal may naturally change tone over time."
+      ],
+      "clean_steps": [
+        [
+          "01",
+          "Cool completely",
+          "Extinguish the flame and wait until every part is cool to touch.",
+          "❄️"
+        ],
+        [
+          "02",
+          "Remove loose ash",
+          "Lift out removable parts if applicable. Empty ash gently over a bin.",
+          "🧹"
+        ],
+        [
+          "03",
+          "Wipe the surfaces",
+          "Use a soft, dry cloth. For residue, use a slightly damp cloth on metal only.",
+          "🧽"
+        ],
+        [
+          "04",
+          "Dry & reassemble",
+          "Dry every metal part fully. Keep the wooden handle dry, then reassemble.",
+          "🌿"
+        ]
+      ],
+      "warning": "The metal becomes hot during use. Never touch, move, empty or clean the burner while hot. Do not immerse the wooden handle. Use only incense suitable for this burner.",
+      "gallery": [
+        [
+          "assets/burner-parts-labelled.webp",
+          "All components, labelled"
+        ],
+        [
+          "assets/incense-parts.png",
+          "Burner components"
+        ],
+        [
+          "assets/burner-extra-original.webp",
+          "Brass burner"
+        ],
+        [
+          "assets/incense-use.png",
+          "Burner in use"
+        ]
+      ],
+      "manual": true,
+      "page": "incense-burner.html",
+      "image_mode": "contain"
+    }
+  ]
+}
