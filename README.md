@@ -56,3 +56,6 @@ The supplied one-page PDF is stored at `assets/spiritualpetal-burner-manual.pdf`
 - Zoom viewer supports previous/next images, keyboard arrow navigation, Escape to close, and clicking the backdrop to close.
 - Compact Copper bottle and Incense burner links remain visible in the sticky header while browsing, including on narrow mobile screens. The current product link is subtly highlighted.
 - Header product links are generated from `products.json`, so newly added products automatically appear there; the horizontal link strip stays compact and scrollable.
+
+
+Product pages: `copper-bottle.html`, `incense-burner.html`, and `copper-shri-yantra.html`. Product cards and gallery are driven by `products.json`.

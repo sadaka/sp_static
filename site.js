@@ -5,7 +5,7 @@ function galleryItem(p,item){return `<a class="gallery-tile" href="${p.page||p.s
 function productSlider(p){
  const host=document.querySelector('.product-hero-image'); if(!host)return;
  const images=(p.gallery||[]).slice();
- const hero=p.slug==='copper-bottle'?'assets/bottle-hero.png':'assets/incense-hero.png';
+ const hero=p.image || '';
  if(!images.some(x=>x[0]===hero)) images.unshift([hero,p.name]);
  if(!images.length)return;
  host.classList.add('product-slider');
