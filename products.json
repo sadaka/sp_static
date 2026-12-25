@@ -191,6 +191,83 @@
       "manual": true,
       "page": "incense-burner.html",
       "image_mode": "contain"
+    },
+    {
+      "slug": "copper-shri-yantra",
+      "number": "03",
+      "name": "Pure Copper Shri Yantra",
+      "category": "Sacred geometry · Traditional worship",
+      "image": "assets/yantra-product.webp",
+      "short": "A substantial 3 × 3 inch Shri Yantra made from pure copper heavy-gauge sheet, presented in a red paper wrap and kraft gift box.",
+      "description": "A finely detailed copper Shri Yantra plaque, made from pure copper heavy-gauge sheet. Unlike very light paper-based or printed alternatives, this is a solid, substantial metal piece with a reassuring weight and intricate engraved detail.",
+      "tradition": "In Hindu traditions, the Shri Yantra (also called Sri Chakra) is a revered sacred-geometric form especially associated with Sri Vidya worship and the Divine Mother, Lalita Tripurasundari. Its interlocking triangles and surrounding lotus forms are contemplated as a symbolic representation of the cosmos and the union of divine principles. Devotees may keep it in a puja space or use it as a focus for prayer and meditation. Traditions and interpretations differ by lineage and family.",
+      "uses": [
+        "A focal point for a home mandir or personal prayer space.",
+        "A contemplative aid during meditation, mantra recitation or quiet reflection.",
+        "A traditional devotional object associated by many devotees with auspiciousness, harmony and abundance.",
+        "A thoughtful gift for someone who values Hindu sacred art and devotional traditions."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Pure copper"
+        ],
+        [
+          "Construction",
+          "Heavy-gauge copper sheet"
+        ],
+        [
+          "Size",
+          "3 × 3 inches (approx. 7.6 × 7.6 cm)"
+        ],
+        [
+          "Feel",
+          "Substantial and weighty; not a lightweight paper sheet"
+        ],
+        [
+          "Presentation",
+          "Red folded-paper wrap in a kraft corrugated flip box"
+        ]
+      ],
+      "howto": [
+        "Choose a clean, stable and respectful place, such as a home mandir, prayer shelf or meditation space.",
+        "Place the yantra flat on a clean surface or on a suitable stand, with the engraved face visible.",
+        "If you wish, gently wipe it with a soft, dry cloth before placing it. Avoid abrasive cleaners and harsh chemicals.",
+        "Offer flowers, a diya or incense if these are part of your customary practice. Keep flames and hot items safely away from the paper wrap and box.",
+        "Spend a few quiet moments in prayer, mantra recitation or meditation. There is no single universal routine; follow your family tradition or the guidance of your teacher."
+      ],
+      "care": [
+        "Handle with clean, dry hands and hold by the edges where practical.",
+        "Dust gently with a soft, dry, non-abrasive cloth.",
+        "Keep away from moisture, water, oils, kumkum paste and chemical cleaners if you want to preserve the natural copper finish.",
+        "Copper can naturally darken or develop patina over time; this is normal and does not mean the plaque is damaged.",
+        "Store in a dry place when not displayed. Keep the red paper wrap and corrugated box dry."
+      ],
+      "gallery": [
+        [
+          "assets/yantra-product.webp",
+          "Front view · engraved copper Shri Yantra"
+        ],
+        [
+          "assets/shriyantra-engraving-closeup.webp",
+          "Close-up · engraved inscriptions and geometry"
+        ],
+        [
+          "assets/shriyantra-unwrapped.webp",
+          "Your red paper presentation wrap"
+        ],
+        [
+          "assets/shriyantra-red-wrap.webp",
+          "Red wrap folded closed"
+        ],
+        [
+          "assets/shriyantra-gift-packaging.png",
+          "Gift presentation · kraft flip box and colourful paper strips"
+        ]
+      ],
+      "manual": false,
+      "page": "copper-shri-yantra.html",
+      "image_mode": "contain"
     }
   ]
 }
