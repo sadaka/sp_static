@@ -5,8 +5,8 @@
       "number": "01",
       "name": "Hammered Copper Water Bottle",
       "category": "Everyday wellness ritual",
-      "image": "assets/bottle-hero.png",
-      "short": "A beautifully textured copper bottle with a fitted copper lid and cream macramé carry bag.",
+      "image": "/assets/bottle-closeup.png",
+      "short": "A beautifully hammered copper bottle with a fitted copper lid and cream macramé carry bag.",
       "description": "A traditional-feeling copper vessel with a distinctive hammered surface, fitted copper lid and cream macramé carry bag. Designed for a simple everyday water routine.",
       "tradition": "Copper vessels have a long history in Indian homes and kitchens. In traditional Ayurvedic practice, water stored in copper vessels has been valued as part of certain daily routines. This is cultural context, not a medical claim or treatment recommendation.",
       "uses": [
@@ -75,32 +75,58 @@
       "warning": "For occasional brightening, use a copper-safe cleaner according to its label. A traditional lemon-and-salt method can alter the finish, so use sparingly, rinse very thoroughly and dry immediately. Avoid storing acidic drinks.",
       "gallery": [
         [
-          "assets/bottle-hammered-original.webp",
+          "/assets/bottle-hammered-original.webp",
           "Hammered copper finish"
         ],
         [
-          "assets/bottle-lifestyle-original.webp",
+          "/assets/bottle-lifestyle-original.webp",
           "Bottle and macramé carry bag"
         ],
         [
-          "assets/bottle-closeup.png",
+          "/assets/bottle-closeup.png",
           "Copper bottle details"
         ],
         [
-          "assets/bottle-carry.png",
-          "Handwoven carry bag"
+          "/assets/bottle-detail.png",
+          "Smart way to carry bottle"
+        ],
+        [
+          "/assets/bottle-carry.png",
+          "Hand made hammered copper water bottle"
         ]
       ],
       "manual": true,
-      "page": "copper-bottle.html",
-      "image_mode": "contain"
+      "page": "/copper-bottle",
+      "image_mode": "contain",
+      "supporting_images": [
+        {
+          "key": "support-1",
+          "src": "/assets/copper-bottle-step1.png",
+          "alt": "Copper bottle ready to be emptied"
+        },
+        {
+          "key": "support-2",
+          "src": "/assets/copper-bottle-step2.png",
+          "alt": "Close-up of the copper bottle surface"
+        },
+        {
+          "key": "support-3",
+          "src": "/assets/copper-bottle-step3.png",
+          "alt": "Copper bottle detail"
+        },
+        {
+          "key": "support-4",
+          "src": "/assets/copper-bottle-step4.png",
+          "alt": "Copper bottle with its macramé carry bag"
+        }
+      ]
     },
     {
       "slug": "incense-burner",
       "number": "02",
       "name": "2-in-1 Brass Incense & Aroma Oil Burner",
       "category": "Indian-inspired ritual",
-      "image": "assets/incense-hero.png",
+      "image": "/assets/incense-hero.png",
       "short": "An ornate gold-toned tabletop burner with a perforated upper tray, lower candle holder and wooden side handle.",
       "description": "A decorative tabletop incense burner designed to bring a considered ritual detail to a prayer, meditation or home fragrance space. The design features a perforated upper tray, lower candle holder and wooden side handle.",
       "tradition": "Incense has a long-standing place in many Indian household, devotional and welcoming rituals. Its fragrance is often used to mark a moment of prayer, meditation or quiet reflection. Practices vary across regions, families and traditions.",
@@ -172,32 +198,74 @@
       "warning": "The metal becomes hot during use. Never touch, move, empty or clean the burner while hot. Do not immerse the wooden handle. Use only incense suitable for this burner.",
       "gallery": [
         [
-          "assets/burner-parts-labelled.webp",
+          "/assets/burner-parts-labelled.webp",
           "All components, labelled"
         ],
         [
-          "assets/incense-parts.png",
+          "/assets/incense-parts.png",
           "Burner components"
         ],
         [
-          "assets/burner-extra-original.webp",
+          "/assets/burner-finished.png",
           "Brass burner"
         ],
         [
-          "assets/incense-use.png",
+          "/assets/incense-festival.png",
+          "Burner in style"
+        ],
+        [
+          "/assets/incense-dimension.png",
+          "Burner in style"
+        ],
+        [
+          "/assets/burner-mesh.png",
+          "Brass burner"
+        ],
+        [
+          "/assets/burner-plate.png",
+          "Brass burner"
+        ],
+        [
+          "/assets/burner-with-candle.png",
+          "Brass burner"
+        ],
+        [
+          "/assets/incense-use.png",
           "Burner in use"
         ]
       ],
       "manual": true,
-      "page": "incense-burner.html",
-      "image_mode": "contain"
+      "page": "/incense-burner/",
+      "image_mode": "contain",
+      "supporting_images": [
+        {
+          "key": "support-1",
+          "src": "/assets/burner-parts-labelled.webp",
+          "alt": "User supplied labelled photograph of the brass burner parts: holder, base, mesh, knob and oil plate"
+        },
+        {
+          "key": "support-2",
+          "src": "/assets/burner-mesh.png",
+          "alt": "Perforated brass mesh insert"
+        },
+        {
+          "key": "support-3",
+          "src": "/assets/burner-plate.png",
+          "alt": "Perforated brass mesh insert"
+        },
+        {
+          "key": "support-4",
+          "src": "/assets/burner-with-candle.png",
+          "alt": "Put tea light candle underneath"
+        }
+      ]
     },
     {
       "slug": "copper-shri-yantra",
       "number": "03",
       "name": "Pure Copper Shri Yantra",
       "category": "Sacred geometry · Traditional worship",
-      "image": "assets/yantra-product.webp",
+      "image": "/assets/yantra-product.webp",
       "short": "A substantial 3 × 3 inch Shri Yantra made from pure copper heavy-gauge sheet, presented in a red paper wrap and kraft gift box.",
       "description": "A finely detailed copper Shri Yantra plaque, made from pure copper heavy-gauge sheet. Unlike very light paper-based or printed alternatives, this is a solid, substantial metal piece with a reassuring weight and intricate engraved detail.",
       "tradition": "In Hindu traditions, the Shri Yantra (also called Sri Chakra) is a revered sacred-geometric form especially associated with Sri Vidya worship and the Divine Mother, Lalita Tripurasundari. Its interlocking triangles and surrounding lotus forms are contemplated as a symbolic representation of the cosmos and the union of divine principles. Devotees may keep it in a puja space or use it as a focus for prayer and meditation. Traditions and interpretations differ by lineage and family.",
@@ -245,28 +313,216 @@
       ],
       "gallery": [
         [
-          "assets/yantra-product.webp",
+          "/assets/yantra-product.webp",
           "Front view · engraved copper Shri Yantra"
         ],
         [
-          "assets/shriyantra-engraving-closeup.webp",
+          "/assets/shriyantra-engraving-closeup.webp",
           "Close-up · engraved inscriptions and geometry"
         ],
         [
-          "assets/shriyantra-unwrapped.webp",
+          "/assets/shriyantra-unwrapped.webp",
           "Your red paper presentation wrap"
         ],
         [
-          "assets/shriyantra-red-wrap.webp",
+          "/assets/shriyantra-red-wrap.webp",
           "Red wrap folded closed"
         ],
         [
-          "assets/shriyantra-gift-packaging.png",
+          "/assets/shriyantra-gift-packaging.png",
           "Gift presentation · kraft flip box and colourful paper strips"
         ]
       ],
       "manual": false,
-      "page": "copper-shri-yantra.html",
+      "page": "/copper-shri-yantra/",
+      "image_mode": "contain"
+    },
+    {
+      "slug": "vishnu-shankh",
+      "number": "04",
+      "name": "Vishnu Shankh",
+      "category": "Hindu devotional tradition",
+      "image": "/assets/vishnu-shankh-front.webp",
+      "short": "A petite spiral-form devotional piece associated with Lord Vishnu, approximately 4 cm wide.",
+      "description": "A small spiral-form devotional object with distinctive concentric whorls, suitable for display in a home mandir or devotional collection.",
+      "tradition": "In Hindu iconography, Lord Vishnu is commonly shown holding the Panchajanya shankha (conch) and the Sudarshana chakra. The shankha is associated with sacred sound, auspicious worship and Vaishnava devotion. Names and ritual meanings for particular conch forms vary by region and tradition.",
+      "uses": [
+        "Display in a home mandir or prayer shelf.",
+        "Keep alongside an image or murti of Lord Vishnu as a devotional symbol.",
+        "A compact keepsake for someone interested in Hindu devotional objects."
+      ],
+      "specs": [
+        [
+          "Product form",
+          "Vishnu Shankh / spiral-form devotional piece"
+        ],
+        [
+          "Approximate width",
+          "4 cm"
+        ],
+        [
+          "Appearance",
+          "Concentric spiral whorls"
+        ],
+        [
+          "Display",
+          "Home mandir or devotional shelf"
+        ]
+      ],
+      "howto": [
+        "Choose a clean place in a home mandir, prayer shelf or devotional space.",
+        "Place it securely on a small clean plate or cloth so it cannot roll or fall.",
+        "If customary, include it in prayer or offer flowers. Keep oil, kumkum paste and open flames away unless your ritual instructions call for them.",
+        "Do not assume it is suitable for blowing or holding ritual water; confirm its construction and intended use first."
+      ],
+      "care": [
+        "Handle gently over a soft surface and avoid dropping it.",
+        "Use a soft, dry brush or cloth to remove dust from the grooves.",
+        "Avoid soaking, harsh cleaners and prolonged moisture.",
+        "Store in a dry, padded place when not displayed."
+      ],
+      "gallery": [
+        [
+          "/assets/vishnu-shankh-front.webp",
+          "Spiral detail · raised concentric whorls"
+        ],
+        [
+          "/assets/vishnu-shankh-top.webp",
+          "Top view · circular spiral pattern"
+        ],
+        [
+          "/assets/vishnu-shankh-underside.webp",
+          "Underside · natural opening and structure"
+        ]
+      ],
+      "manual": false,
+      "page": "/vishnu-shankh/",
+      "image_mode": "contain"
+    },
+    {
+      "slug": "pure-copper-tortoise",
+      "number": "05",
+      "name": "Pure Copper Tortoise with Plate",
+      "category": "Vastu · Feng Shui · Traditional symbolism",
+      "image": "/assets/copper-tortoise-hero.png",
+      "short": "A detailed pure copper tortoise with a matching 6 cm plate, associated in tradition with stability, support and longevity.",
+      "description": "A decorative pure copper tortoise with a matching circular plate, designed for a shelf, console or home mandir display.",
+      "tradition": "The tortoise is associated with Kurma, the tortoise incarnation of Lord Vishnu, in Hindu tradition. In Feng Shui it is one of the Four Celestial Animals and is linked with protection, support and longevity. Vastu and Feng Shui placement practices vary; these are cultural associations, not guaranteed outcomes.",
+      "specs": [
+        [
+          "Material",
+          "Pure copper"
+        ],
+        [
+          "Plate diameter",
+          "6 cm"
+        ],
+        [
+          "Includes",
+          "Copper tortoise and plate"
+        ]
+      ],
+      "gallery": [
+        [
+          "/assets/copper-tortoise-top.webp",
+          "Top view showing the patterned shell"
+        ],
+        [
+          "/assets/copper-tortoise-side.webp",
+          "Side profile and plate"
+        ],
+        [
+          "/assets/copper-tortoise-detail.webp",
+          "Close-up of the shell detail"
+        ],        
+        [
+          "/assets/copper-totoise-style1.png",
+          "Side profile and plate"
+        ],
+        [
+          "/assets/copper-totoise-style2.png",
+          "Side profile and plate"
+        ],
+        [
+          "/assets/copper-totoise-style3.png",
+          "Side profile and plate"
+        ],
+        [
+          "/assets/copper-totoise-style4.png",
+          "Side profile and plate"
+        ]
+      ],
+      "manual": false,
+      "page": "/pure-copper-tortoise/",
+      "image_mode": "contain"
+    },
+    {
+      "slug": "copper-panch-patra",
+      "number": "06",
+      "name": "Pure Copper Panch Patra with Achamani",
+      "category": "Traditional puja accessory",
+      "image": "/assets/panch-patra-hero.png",
+      "short": "A traditional copper puja set with a 4 cm high Panch Patra pot and a 9 cm Achamani spoon.",
+      "description": "A traditional copper Panch Patra vessel with a matching Achamani spoon, used in many Hindu worship practices for ritual water.",
+      "tradition": "The Panch Patra is a small vessel traditionally used to hold water during puja, while the Achamani spoon is used to take or offer small quantities of water in certain ritual procedures. Names and practices vary by tradition.",
+      "specs": [
+        [
+          "Material",
+          "Pure copper (as supplied)"
+        ],
+        [
+          "Achamani length",
+          "9 cm"
+        ],
+        [
+          "Pot height",
+          "4 cm"
+        ],
+        [
+          "Set",
+          "One pot and one spoon"
+        ]
+      ],
+      "gallery": [
+        [
+          "/assets/panchapatra-set-front.webp",
+          "Panch Patra pot with Achamani spoon"
+        ],
+        [
+          "/assets/panchapatra-in-pot.webp",
+          "Achamani resting inside the pot"
+        ],
+        [
+          "/assets/panchapatra-set.webp",
+          "Complete copper Panch Patra set"
+        ],
+        [
+          "/assets/panchapatra-spoon-detail.webp",
+          "Close-up of the Achamani spoon"
+        ],
+        [
+          "/assets/panch-patra-size.png",
+          "Panch patra size"
+        ],
+        [
+          "/assets/panch-patra-style1.png",
+          "Top view of the copper vessel"
+        ],
+        [
+          "/assets/panch-patra-style2.png",
+          "Top view of the copper vessel"
+        ],
+        [
+          "/assets/panch-patra-style3.png",
+          "Top view of the copper vessel"
+        ],
+        [
+          "/assets/panchapatra-top-view.webp",
+          "Top view of the copper vessel"
+        ]
+      ],
+      "manual": false,
+      "page": "/copper-panch-patra/",
       "image_mode": "contain"
     }
   ]
