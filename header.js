@@ -18,7 +18,7 @@
           </div>
           <a class="mobile-support" href="mailto:ask.goodthingsglobal@gmail.com?subject=SpiritualPetal%20Product%20Enquiry">Email us</a>
         </nav>
-        <a class="header-button" href="mailto:ask.goodthingsglobal@gmail.com?subject=SpiritualPetal%20Enquiry">Enquiry / Support <span aria-hidden="true">↗</span></a>
+        <a class="header-button" data-open-form>Enquiry / Support <span aria-hidden="true">↗</span></a>
       </div>
     </header>
     <div class="tricolor-bar" aria-hidden="true"><span></span><span></span><span></span></div>`;
